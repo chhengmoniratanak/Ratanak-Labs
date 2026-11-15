@@ -10,6 +10,8 @@
 
 * **Cisco CCNP Enterprise Core (350-401 ENCOR) v1.2** - [Certificate](<./Skills-&_Courses/CBT Nuggets/Moniratanak Chheng-Cisco CCNP Enterprise Core (350-401 ENCOR) v1.2 (1).pdf>)
 * **BIG-IP Administration Install, Initial Configuration, and Upgrade (F5CAB1)** - [Certificate](<./Skills-&_Courses/CBT Nuggets/Moniratanak Chheng-BIG-IP Administration Install, Initial Configuration, and Upgrade (F5CAB1) (2).pdf>)
+* **Cisco CCNP Security Core (350-701 SCOR)** - [Certificate](<./Skills-&_Courses/CBT Nuggets/Moniratanak Chheng-Cisco CCNP Security Core (350-701 SCOR) v2.0.pdf>)
+* **Cisco CCNP Securing Networks with Cisco Firepower (300-710 SNCF)** - [Certificate](<./Skills-&_Courses/CBT Nuggets/Moniratanak Chheng-Cisco CCNP Securing Networks with Cisco Firepower (300-710 SNCF).pdf>)
 
 </details>
 
