@@ -14,6 +14,7 @@
 * **Cisco CCNP Securing Networks with Cisco Firepower (300-710 SNCF)** - [Certificate](<./Skills-&_Courses/CBT Nuggets/Moniratanak Chheng-Cisco CCNP Securing Networks with Cisco Firepower (300-710 SNCF).pdf>)
 * **Cisco CCNP Enterprise Advanced Routing and Services (300-410 ENARSI)** - [Certificate](<./Skills-&_Courses/CBT Nuggets/Moniratanak Chheng-Cisco CCNP Enterprise Advanced Routing and Services (300-410 ENARSI) v1.1.pdf>)
 * **Juniper JNCIA-Junos (JN0-105)** - [Certificate](<./Skills-&_Courses/CBT Nuggets/Moniratanak Chheng-Juniper JNCIA-Junos (JN0-105).pdf>)
+* **BIG-IP Administration Data Plane Concepts (F5CAB2)** - [Certificate](<./Skills-&_Courses/CBT Nuggets/Moniratanak Chheng-BIG-IP Administration Data Plane Concepts (F5CAB2).pdf>)
 
 </details>
 
