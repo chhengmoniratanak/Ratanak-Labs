@@ -16,6 +16,7 @@
 * **Juniper JNCIA-Junos (JN0-105)** - [Certificate](<./Skills-&_Courses/CBT Nuggets/Moniratanak Chheng-Juniper JNCIA-Junos (JN0-105).pdf>)
 * **BIG-IP Administration Data Plane Concepts (F5CAB2)** - [Certificate](<./Skills-&_Courses/CBT Nuggets/Moniratanak Chheng-BIG-IP Administration Data Plane Concepts (F5CAB2).pdf>)
 * **Cisco CCNP Designing Enterprise Networks** - [Certificate](<./Skills-&_Courses/CBT Nuggets/Moniratanak Chheng-Cisco CCNP Designing Enterprise Networks (300-420 ENSLD) v1.1.pdf>)
+* **BIG-IP Administration Data Plane Configuration (F5CAB3)** - [Certificate](<./Skills-&_Courses/CBT Nuggets/Moniratanak Chheng-BIG-IP Administration Data Plane Configuration (F5CAB3).pdf>)
 
 </details>
 
